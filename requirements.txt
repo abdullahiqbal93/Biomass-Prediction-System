@@ -1,0 +1,24 @@
+# FastAPI Backend
+fastapi
+uvicorn
+python-multipart
+requests
+
+# Deep Learning & Computer Vision
+torch
+torchvision
+timm
+
+# Data Processing
+pandas
+numpy
+scikit-learn
+
+# Utilities
+Pillow
+tqdm
+
+# HTTP client for testing
+httpx
+python-multipart
+
