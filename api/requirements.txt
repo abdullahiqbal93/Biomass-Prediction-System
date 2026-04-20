@@ -1,0 +1,16 @@
+# FastAPI Backend Dependencies for CSIRO Biomass API
+
+# Core FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# PyTorch (already in main requirements.txt, but listed for reference)
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# Image processing
+Pillow>=10.0.0
+
+# HTTP client for testing
+httpx==0.25.1
+python-multipart==0.0.6
